@@ -2,6 +2,11 @@
 
 Одностраничный промо-сайт (лендинг) для продажи кроссовок Nike и Adidas с акцентом на линейку Air Force 1. Проект сочетает витрину моделей, выбор размера и быстрый переход к оформлению заказа в Telegram.
 
+## 🔗 Открыть лендинг
+
+- **Сайт (GitHub Pages):** https://evgeniy-ik.github.io/krossovki-shop-landing/
+- **Репозиторий:** https://github.com/Evgeniy-Ik/krossovki-shop-landing
+
 ## Название
 
 **КРОССНАБ** — промо-лендинг «Air Force 1 в топовых расцветках и складе».
